@@ -1,0 +1,14 @@
+CombinedSets1_10NODUPLICATES.json
+Set11crime_articles.json
+gdelt_articles_for_gpt.json
+processed_urls.json
+gdelt_us_crime_events.csv
+gdelt_all_us_crime_urls.csv
+GDELTfailed_urls.txt
+progress_log.txt
+gdelt_csvs/
+NewData/
+GDELT+NewsAPI_DataCollection/
+__pycache__/
+*.pyc
+.idea/
